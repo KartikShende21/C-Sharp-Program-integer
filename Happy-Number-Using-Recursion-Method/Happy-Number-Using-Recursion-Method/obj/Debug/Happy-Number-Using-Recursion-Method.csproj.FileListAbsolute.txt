@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Happy-Number-Using-Recursion-Method\Happy-Number-Using-Recursion-Method\bin\Debug\Happy-Number-Using-Recursion-Method.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Happy-Number-Using-Recursion-Method\Happy-Number-Using-Recursion-Method\bin\Debug\Happy-Number-Using-Recursion-Method.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Happy-Number-Using-Recursion-Method\Happy-Number-Using-Recursion-Method\bin\Debug\Happy-Number-Using-Recursion-Method.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Happy-Number-Using-Recursion-Method\Happy-Number-Using-Recursion-Method\obj\Debug\Happy-Number-Using-Recursion-Method.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Happy-Number-Using-Recursion-Method\Happy-Number-Using-Recursion-Method\obj\Debug\Happy-Number-Using-Recursion-Method.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Happy-Number-Using-Recursion-Method\Happy-Number-Using-Recursion-Method\obj\Debug\Happy-Number-Using-Recursion-Method.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Happy-Number-Using-Recursion-Method\Happy-Number-Using-Recursion-Method\obj\Debug\Happy-Number-Using-Recursion-Method.pdb

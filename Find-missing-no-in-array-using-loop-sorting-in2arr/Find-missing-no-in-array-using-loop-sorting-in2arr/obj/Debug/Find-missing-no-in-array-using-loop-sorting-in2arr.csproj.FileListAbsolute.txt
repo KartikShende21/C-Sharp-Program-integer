@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-array-using-loop-sorting-in2arr\Find-missing-no-in-array-using-loop-sorting-in2arr\bin\Debug\Find-missing-no-in-array-using-loop-sorting-in2arr.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-array-using-loop-sorting-in2arr\Find-missing-no-in-array-using-loop-sorting-in2arr\bin\Debug\Find-missing-no-in-array-using-loop-sorting-in2arr.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-array-using-loop-sorting-in2arr\Find-missing-no-in-array-using-loop-sorting-in2arr\bin\Debug\Find-missing-no-in-array-using-loop-sorting-in2arr.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-array-using-loop-sorting-in2arr\Find-missing-no-in-array-using-loop-sorting-in2arr\obj\Debug\Find-missing-no-in-array-using-loop-sorting-in2arr.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-array-using-loop-sorting-in2arr\Find-missing-no-in-array-using-loop-sorting-in2arr\obj\Debug\Find-missing-no-in-array-using-loop-sorting-in2arr.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-array-using-loop-sorting-in2arr\Find-missing-no-in-array-using-loop-sorting-in2arr\obj\Debug\Find-missing-no-in-array-using-loop-sorting-in2arr.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-array-using-loop-sorting-in2arr\Find-missing-no-in-array-using-loop-sorting-in2arr\obj\Debug\Find-missing-no-in-array-using-loop-sorting-in2arr.pdb

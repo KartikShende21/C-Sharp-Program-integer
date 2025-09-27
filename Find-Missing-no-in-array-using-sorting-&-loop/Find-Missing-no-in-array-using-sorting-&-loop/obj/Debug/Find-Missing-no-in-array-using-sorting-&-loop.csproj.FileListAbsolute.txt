@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-Missing-no-in-array-using-sorting-&-loop\Find-Missing-no-in-array-using-sorting-&-loop\bin\Debug\Find-Missing-no-in-array-using-sorting-&-loop.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-Missing-no-in-array-using-sorting-&-loop\Find-Missing-no-in-array-using-sorting-&-loop\bin\Debug\Find-Missing-no-in-array-using-sorting-&-loop.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-Missing-no-in-array-using-sorting-&-loop\Find-Missing-no-in-array-using-sorting-&-loop\bin\Debug\Find-Missing-no-in-array-using-sorting-&-loop.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-Missing-no-in-array-using-sorting-&-loop\Find-Missing-no-in-array-using-sorting-&-loop\obj\Debug\Find-Missing-no-in-array-using-sorting-&-loop.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-Missing-no-in-array-using-sorting-&-loop\Find-Missing-no-in-array-using-sorting-&-loop\obj\Debug\Find-Missing-no-in-array-using-sorting-&-loop.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-Missing-no-in-array-using-sorting-&-loop\Find-Missing-no-in-array-using-sorting-&-loop\obj\Debug\Find-Missing-no-in-array-using-sorting-&-loop.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-Missing-no-in-array-using-sorting-&-loop\Find-Missing-no-in-array-using-sorting-&-loop\obj\Debug\Find-Missing-no-in-array-using-sorting-&-loop.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-Missing-no-in-array-using-sorting-&-loop\Find-Missing-no-in-array-using-sorting-&-loop\obj\Debug\Find-Missing-no-in-array-using-sorting-&-loop.exe.config

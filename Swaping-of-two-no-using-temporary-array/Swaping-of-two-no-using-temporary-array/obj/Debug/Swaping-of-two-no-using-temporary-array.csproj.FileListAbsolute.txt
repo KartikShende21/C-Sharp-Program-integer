@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-two-no-using-temporary-array\Swaping-of-two-no-using-temporary-array\bin\Debug\Swaping-of-two-no-using-temporary-array.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-two-no-using-temporary-array\Swaping-of-two-no-using-temporary-array\bin\Debug\Swaping-of-two-no-using-temporary-array.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-two-no-using-temporary-array\Swaping-of-two-no-using-temporary-array\bin\Debug\Swaping-of-two-no-using-temporary-array.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-two-no-using-temporary-array\Swaping-of-two-no-using-temporary-array\obj\Debug\Swaping-of-two-no-using-temporary-array.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-two-no-using-temporary-array\Swaping-of-two-no-using-temporary-array\obj\Debug\Swaping-of-two-no-using-temporary-array.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-two-no-using-temporary-array\Swaping-of-two-no-using-temporary-array\obj\Debug\Swaping-of-two-no-using-temporary-array.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-two-no-using-temporary-array\Swaping-of-two-no-using-temporary-array\obj\Debug\Swaping-of-two-no-using-temporary-array.pdb

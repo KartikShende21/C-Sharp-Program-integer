@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\No-Reversed-using-Recursion-Method\No-Reversed-using-Recursion-Method\bin\Debug\No-Reversed-using-Recursion-Method.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\No-Reversed-using-Recursion-Method\No-Reversed-using-Recursion-Method\bin\Debug\No-Reversed-using-Recursion-Method.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\No-Reversed-using-Recursion-Method\No-Reversed-using-Recursion-Method\bin\Debug\No-Reversed-using-Recursion-Method.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\No-Reversed-using-Recursion-Method\No-Reversed-using-Recursion-Method\obj\Debug\No-Reversed-using-Recursion-Method.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\No-Reversed-using-Recursion-Method\No-Reversed-using-Recursion-Method\obj\Debug\No-Reversed-using-Recursion-Method.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\No-Reversed-using-Recursion-Method\No-Reversed-using-Recursion-Method\obj\Debug\No-Reversed-using-Recursion-Method.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\No-Reversed-using-Recursion-Method\No-Reversed-using-Recursion-Method\obj\Debug\No-Reversed-using-Recursion-Method.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\No-Reversed-using-Recursion-Method\No-Reversed-using-Recursion-Method\obj\Debug\No-Reversed-using-Recursion-Method.exe.config

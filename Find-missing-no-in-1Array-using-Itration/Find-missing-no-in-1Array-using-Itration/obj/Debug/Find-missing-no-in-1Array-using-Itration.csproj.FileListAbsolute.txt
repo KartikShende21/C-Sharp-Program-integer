@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-1Array-using-Itration\Find-missing-no-in-1Array-using-Itration\bin\Debug\Find-missing-no-in-1Array-using-Itration.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-1Array-using-Itration\Find-missing-no-in-1Array-using-Itration\bin\Debug\Find-missing-no-in-1Array-using-Itration.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-1Array-using-Itration\Find-missing-no-in-1Array-using-Itration\bin\Debug\Find-missing-no-in-1Array-using-Itration.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-1Array-using-Itration\Find-missing-no-in-1Array-using-Itration\obj\Debug\Find-missing-no-in-1Array-using-Itration.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-1Array-using-Itration\Find-missing-no-in-1Array-using-Itration\obj\Debug\Find-missing-no-in-1Array-using-Itration.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-1Array-using-Itration\Find-missing-no-in-1Array-using-Itration\obj\Debug\Find-missing-no-in-1Array-using-Itration.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-1Array-using-Itration\Find-missing-no-in-1Array-using-Itration\obj\Debug\Find-missing-no-in-1Array-using-Itration.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-1Array-using-Itration\Find-missing-no-in-1Array-using-Itration\obj\Debug\Find-missing-no-in-1Array-using-Itration.exe.config

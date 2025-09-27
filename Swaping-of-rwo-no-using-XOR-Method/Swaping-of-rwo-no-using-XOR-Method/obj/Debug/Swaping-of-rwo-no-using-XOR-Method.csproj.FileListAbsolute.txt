@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-rwo-no-using-XOR-Method\Swaping-of-rwo-no-using-XOR-Method\bin\Debug\Swaping-of-rwo-no-using-XOR-Method.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-rwo-no-using-XOR-Method\Swaping-of-rwo-no-using-XOR-Method\bin\Debug\Swaping-of-rwo-no-using-XOR-Method.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-rwo-no-using-XOR-Method\Swaping-of-rwo-no-using-XOR-Method\bin\Debug\Swaping-of-rwo-no-using-XOR-Method.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-rwo-no-using-XOR-Method\Swaping-of-rwo-no-using-XOR-Method\obj\Debug\Swaping-of-rwo-no-using-XOR-Method.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-rwo-no-using-XOR-Method\Swaping-of-rwo-no-using-XOR-Method\obj\Debug\Swaping-of-rwo-no-using-XOR-Method.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-rwo-no-using-XOR-Method\Swaping-of-rwo-no-using-XOR-Method\obj\Debug\Swaping-of-rwo-no-using-XOR-Method.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-rwo-no-using-XOR-Method\Swaping-of-rwo-no-using-XOR-Method\obj\Debug\Swaping-of-rwo-no-using-XOR-Method.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-rwo-no-using-XOR-Method\Swaping-of-rwo-no-using-XOR-Method\obj\Debug\Swaping-of-rwo-no-using-XOR-Method.exe.config

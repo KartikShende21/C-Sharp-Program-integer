@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Big-integer-addition\Big-integer-addition\bin\Debug\Big-integer-addition.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Big-integer-addition\Big-integer-addition\bin\Debug\Big-integer-addition.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Big-integer-addition\Big-integer-addition\bin\Debug\Big-integer-addition.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Big-integer-addition\Big-integer-addition\obj\Debug\Big-integer-addition.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Big-integer-addition\Big-integer-addition\obj\Debug\Big-integer-addition.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Big-integer-addition\Big-integer-addition\obj\Debug\Big-integer-addition.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Big-integer-addition\Big-integer-addition\obj\Debug\Big-integer-addition.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Big-integer-addition\Big-integer-addition\obj\Debug\Big-integer-addition.exe.config

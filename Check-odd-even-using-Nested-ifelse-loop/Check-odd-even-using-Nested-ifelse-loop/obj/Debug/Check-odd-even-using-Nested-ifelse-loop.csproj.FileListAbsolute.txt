@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program-String\Check-odd-even-using-Nested-ifelse-loop\Check-odd-even-using-Nested-ifelse-loop\bin\Debug\Check-odd-even-using-Nested-ifelse-loop.exe.config
+C:\Users\Pooja\Desktop\Console-Program-String\Check-odd-even-using-Nested-ifelse-loop\Check-odd-even-using-Nested-ifelse-loop\bin\Debug\Check-odd-even-using-Nested-ifelse-loop.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Check-odd-even-using-Nested-ifelse-loop\Check-odd-even-using-Nested-ifelse-loop\bin\Debug\Check-odd-even-using-Nested-ifelse-loop.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Check-odd-even-using-Nested-ifelse-loop\Check-odd-even-using-Nested-ifelse-loop\obj\Debug\Check-odd-even-using-Nested-ifelse-loop.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Check-odd-even-using-Nested-ifelse-loop\Check-odd-even-using-Nested-ifelse-loop\obj\Debug\Check-odd-even-using-Nested-ifelse-loop.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Check-odd-even-using-Nested-ifelse-loop\Check-odd-even-using-Nested-ifelse-loop\obj\Debug\Check-odd-even-using-Nested-ifelse-loop.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Check-odd-even-using-Nested-ifelse-loop\Check-odd-even-using-Nested-ifelse-loop\obj\Debug\Check-odd-even-using-Nested-ifelse-loop.pdb

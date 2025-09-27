@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-i2-array-1-Complete-2-missing\Find-missing-no-i2-array-1-Complete-2-missing\bin\Debug\Find-missing-no-i2-array-1-Complete-2-missing.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-i2-array-1-Complete-2-missing\Find-missing-no-i2-array-1-Complete-2-missing\bin\Debug\Find-missing-no-i2-array-1-Complete-2-missing.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-i2-array-1-Complete-2-missing\Find-missing-no-i2-array-1-Complete-2-missing\bin\Debug\Find-missing-no-i2-array-1-Complete-2-missing.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-i2-array-1-Complete-2-missing\Find-missing-no-i2-array-1-Complete-2-missing\obj\Debug\Find-missing-no-i2-array-1-Complete-2-missing.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-i2-array-1-Complete-2-missing\Find-missing-no-i2-array-1-Complete-2-missing\obj\Debug\Find-missing-no-i2-array-1-Complete-2-missing.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-i2-array-1-Complete-2-missing\Find-missing-no-i2-array-1-Complete-2-missing\obj\Debug\Find-missing-no-i2-array-1-Complete-2-missing.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-i2-array-1-Complete-2-missing\Find-missing-no-i2-array-1-Complete-2-missing\obj\Debug\Find-missing-no-i2-array-1-Complete-2-missing.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-i2-array-1-Complete-2-missing\Find-missing-no-i2-array-1-Complete-2-missing\obj\Debug\Find-missing-no-i2-array-1-Complete-2-missing.exe.config

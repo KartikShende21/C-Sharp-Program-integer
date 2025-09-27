@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-array\Find-missing-no-in-array\bin\Debug\Find-missing-no-in-array.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-array\Find-missing-no-in-array\bin\Debug\Find-missing-no-in-array.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-array\Find-missing-no-in-array\bin\Debug\Find-missing-no-in-array.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-array\Find-missing-no-in-array\obj\Debug\Find-missing-no-in-array.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-array\Find-missing-no-in-array\obj\Debug\Find-missing-no-in-array.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-array\Find-missing-no-in-array\obj\Debug\Find-missing-no-in-array.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-array\Find-missing-no-in-array\obj\Debug\Find-missing-no-in-array.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-array\Find-missing-no-in-array\obj\Debug\Find-missing-no-in-array.exe.config

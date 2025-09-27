@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-serie-1+2+N-using-Recursion\Sum-of-serie-1+2+N-using-Recursion\bin\Debug\Sum-of-serie-1+2+N-using-Recursion.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-serie-1+2+N-using-Recursion\Sum-of-serie-1+2+N-using-Recursion\bin\Debug\Sum-of-serie-1+2+N-using-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-serie-1+2+N-using-Recursion\Sum-of-serie-1+2+N-using-Recursion\bin\Debug\Sum-of-serie-1+2+N-using-Recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-serie-1+2+N-using-Recursion\Sum-of-serie-1+2+N-using-Recursion\obj\Debug\Sum-of-serie-1+2+N-using-Recursion.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-serie-1+2+N-using-Recursion\Sum-of-serie-1+2+N-using-Recursion\obj\Debug\Sum-of-serie-1+2+N-using-Recursion.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-serie-1+2+N-using-Recursion\Sum-of-serie-1+2+N-using-Recursion\obj\Debug\Sum-of-serie-1+2+N-using-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-serie-1+2+N-using-Recursion\Sum-of-serie-1+2+N-using-Recursion\obj\Debug\Sum-of-serie-1+2+N-using-Recursion.pdb

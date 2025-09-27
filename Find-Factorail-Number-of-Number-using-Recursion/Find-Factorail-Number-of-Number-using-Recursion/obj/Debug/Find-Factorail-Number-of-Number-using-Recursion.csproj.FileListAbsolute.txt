@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-Factorail-Number-of-Number-using-Recursion\Find-Factorail-Number-of-Number-using-Recursion\bin\Debug\Find-Factorail-Number-of-Number-using-Recursion.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-Factorail-Number-of-Number-using-Recursion\Find-Factorail-Number-of-Number-using-Recursion\bin\Debug\Find-Factorail-Number-of-Number-using-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-Factorail-Number-of-Number-using-Recursion\Find-Factorail-Number-of-Number-using-Recursion\bin\Debug\Find-Factorail-Number-of-Number-using-Recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-Factorail-Number-of-Number-using-Recursion\Find-Factorail-Number-of-Number-using-Recursion\obj\Debug\Find-Factorail-Number-of-Number-using-Recursion.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-Factorail-Number-of-Number-using-Recursion\Find-Factorail-Number-of-Number-using-Recursion\obj\Debug\Find-Factorail-Number-of-Number-using-Recursion.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-Factorail-Number-of-Number-using-Recursion\Find-Factorail-Number-of-Number-using-Recursion\obj\Debug\Find-Factorail-Number-of-Number-using-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-Factorail-Number-of-Number-using-Recursion\Find-Factorail-Number-of-Number-using-Recursion\obj\Debug\Find-Factorail-Number-of-Number-using-Recursion.pdb

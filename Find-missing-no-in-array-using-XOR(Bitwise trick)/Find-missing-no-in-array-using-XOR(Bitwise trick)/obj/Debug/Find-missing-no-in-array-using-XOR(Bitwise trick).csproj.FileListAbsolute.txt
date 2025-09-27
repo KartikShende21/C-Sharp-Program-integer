@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-array-using-XOR(Bitwise trick)\Find-missing-no-in-array-using-XOR(Bitwise trick)\bin\Debug\Find-missing-no-in-array-using-XOR(Bitwise trick).exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-array-using-XOR(Bitwise trick)\Find-missing-no-in-array-using-XOR(Bitwise trick)\bin\Debug\Find-missing-no-in-array-using-XOR(Bitwise trick).exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-array-using-XOR(Bitwise trick)\Find-missing-no-in-array-using-XOR(Bitwise trick)\bin\Debug\Find-missing-no-in-array-using-XOR(Bitwise trick).pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-array-using-XOR(Bitwise trick)\Find-missing-no-in-array-using-XOR(Bitwise trick)\obj\Debug\Find-missing-no-in-array-using-XOR(Bitwise trick).csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-array-using-XOR(Bitwise trick)\Find-missing-no-in-array-using-XOR(Bitwise trick)\obj\Debug\Find-missing-no-in-array-using-XOR(Bitwise trick).csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-array-using-XOR(Bitwise trick)\Find-missing-no-in-array-using-XOR(Bitwise trick)\obj\Debug\Find-missing-no-in-array-using-XOR(Bitwise trick).exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-missing-no-in-array-using-XOR(Bitwise trick)\Find-missing-no-in-array-using-XOR(Bitwise trick)\obj\Debug\Find-missing-no-in-array-using-XOR(Bitwise trick).pdb

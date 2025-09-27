@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Digital-Root\Digital-Root\bin\Debug\Digital-Root.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Digital-Root\Digital-Root\bin\Debug\Digital-Root.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Digital-Root\Digital-Root\bin\Debug\Digital-Root.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Digital-Root\Digital-Root\obj\Debug\Digital-Root.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Digital-Root\Digital-Root\obj\Debug\Digital-Root.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Digital-Root\Digital-Root\obj\Debug\Digital-Root.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Digital-Root\Digital-Root\obj\Debug\Digital-Root.pdb

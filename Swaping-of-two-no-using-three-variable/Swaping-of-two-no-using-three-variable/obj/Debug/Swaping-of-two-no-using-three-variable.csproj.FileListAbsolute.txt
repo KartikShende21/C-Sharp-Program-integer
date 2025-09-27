@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-two-no-using-three-variable\Swaping-of-two-no-using-three-variable\bin\Debug\Swaping-of-two-no-using-three-variable.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-two-no-using-three-variable\Swaping-of-two-no-using-three-variable\bin\Debug\Swaping-of-two-no-using-three-variable.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-two-no-using-three-variable\Swaping-of-two-no-using-three-variable\bin\Debug\Swaping-of-two-no-using-three-variable.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-two-no-using-three-variable\Swaping-of-two-no-using-three-variable\obj\Debug\Swaping-of-two-no-using-three-variable.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-two-no-using-three-variable\Swaping-of-two-no-using-three-variable\obj\Debug\Swaping-of-two-no-using-three-variable.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-two-no-using-three-variable\Swaping-of-two-no-using-three-variable\obj\Debug\Swaping-of-two-no-using-three-variable.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-two-no-using-three-variable\Swaping-of-two-no-using-three-variable\obj\Debug\Swaping-of-two-no-using-three-variable.pdb

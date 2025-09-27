@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Digital-Root-using-Recursion\Digital-Root-using-Recursion\bin\Debug\Digital-Root-using-Recursion.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Digital-Root-using-Recursion\Digital-Root-using-Recursion\bin\Debug\Digital-Root-using-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Digital-Root-using-Recursion\Digital-Root-using-Recursion\bin\Debug\Digital-Root-using-Recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Digital-Root-using-Recursion\Digital-Root-using-Recursion\obj\Debug\Digital-Root-using-Recursion.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Digital-Root-using-Recursion\Digital-Root-using-Recursion\obj\Debug\Digital-Root-using-Recursion.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Digital-Root-using-Recursion\Digital-Root-using-Recursion\obj\Debug\Digital-Root-using-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Digital-Root-using-Recursion\Digital-Root-using-Recursion\obj\Debug\Digital-Root-using-Recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Digital-Root-using-Recursion\Digital-Root-using-Recursion\obj\Debug\Digital-Root-using-Recursion.exe.config

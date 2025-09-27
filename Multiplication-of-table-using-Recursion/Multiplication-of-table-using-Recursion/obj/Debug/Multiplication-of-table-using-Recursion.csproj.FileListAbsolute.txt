@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Multiplication-of-table-using-Recursion\Multiplication-of-table-using-Recursion\bin\Debug\Multiplication-of-table-using-Recursion.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Multiplication-of-table-using-Recursion\Multiplication-of-table-using-Recursion\bin\Debug\Multiplication-of-table-using-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Multiplication-of-table-using-Recursion\Multiplication-of-table-using-Recursion\bin\Debug\Multiplication-of-table-using-Recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Multiplication-of-table-using-Recursion\Multiplication-of-table-using-Recursion\obj\Debug\Multiplication-of-table-using-Recursion.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Multiplication-of-table-using-Recursion\Multiplication-of-table-using-Recursion\obj\Debug\Multiplication-of-table-using-Recursion.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Multiplication-of-table-using-Recursion\Multiplication-of-table-using-Recursion\obj\Debug\Multiplication-of-table-using-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Multiplication-of-table-using-Recursion\Multiplication-of-table-using-Recursion\obj\Debug\Multiplication-of-table-using-Recursion.pdb

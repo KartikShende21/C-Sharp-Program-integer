@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Armstronge-number-find\Armstronge-number-find\bin\Debug\Armstronge-number-find.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Armstronge-number-find\Armstronge-number-find\bin\Debug\Armstronge-number-find.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Armstronge-number-find\Armstronge-number-find\bin\Debug\Armstronge-number-find.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Armstronge-number-find\Armstronge-number-find\obj\Debug\Armstronge-number-find.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Armstronge-number-find\Armstronge-number-find\obj\Debug\Armstronge-number-find.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Armstronge-number-find\Armstronge-number-find\obj\Debug\Armstronge-number-find.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Armstronge-number-find\Armstronge-number-find\obj\Debug\Armstronge-number-find.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Armstronge-number-find\Armstronge-number-find\obj\Debug\Armstronge-number-find.exe.config

@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Digit-Count-In-Array\Digit-Count-In-Array\bin\Debug\Digit-Count-In-Array.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Digit-Count-In-Array\Digit-Count-In-Array\bin\Debug\Digit-Count-In-Array.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Digit-Count-In-Array\Digit-Count-In-Array\bin\Debug\Digit-Count-In-Array.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Digit-Count-In-Array\Digit-Count-In-Array\obj\Debug\Digit-Count-In-Array.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Digit-Count-In-Array\Digit-Count-In-Array\obj\Debug\Digit-Count-In-Array.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Digit-Count-In-Array\Digit-Count-In-Array\obj\Debug\Digit-Count-In-Array.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Digit-Count-In-Array\Digit-Count-In-Array\obj\Debug\Digit-Count-In-Array.pdb

@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Pascal-Traingle-print\Pascal-Traingle-print\bin\Debug\Pascal-Traingle-print.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Pascal-Traingle-print\Pascal-Traingle-print\bin\Debug\Pascal-Traingle-print.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Pascal-Traingle-print\Pascal-Traingle-print\bin\Debug\Pascal-Traingle-print.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Pascal-Traingle-print\Pascal-Traingle-print\obj\Debug\Pascal-Traingle-print.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Pascal-Traingle-print\Pascal-Traingle-print\obj\Debug\Pascal-Traingle-print.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Pascal-Traingle-print\Pascal-Traingle-print\obj\Debug\Pascal-Traingle-print.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Pascal-Traingle-print\Pascal-Traingle-print\obj\Debug\Pascal-Traingle-print.pdb

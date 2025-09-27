@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Print-number-traingle\Print-number-traingle\bin\Debug\Print-number-traingle.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Print-number-traingle\Print-number-traingle\bin\Debug\Print-number-traingle.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Print-number-traingle\Print-number-traingle\bin\Debug\Print-number-traingle.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Print-number-traingle\Print-number-traingle\obj\Debug\Print-number-traingle.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Print-number-traingle\Print-number-traingle\obj\Debug\Print-number-traingle.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Print-number-traingle\Print-number-traingle\obj\Debug\Print-number-traingle.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Print-number-traingle\Print-number-traingle\obj\Debug\Print-number-traingle.pdb

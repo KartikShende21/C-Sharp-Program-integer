@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Number-Reverse\Number-Reverse\bin\Debug\Number-Reverse.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Number-Reverse\Number-Reverse\bin\Debug\Number-Reverse.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Number-Reverse\Number-Reverse\bin\Debug\Number-Reverse.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Number-Reverse\Number-Reverse\obj\Debug\Number-Reverse.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Number-Reverse\Number-Reverse\obj\Debug\Number-Reverse.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Number-Reverse\Number-Reverse\obj\Debug\Number-Reverse.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Number-Reverse\Number-Reverse\obj\Debug\Number-Reverse.pdb

@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Prime-Number\Prime-Number\bin\Debug\Prime-Number.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Prime-Number\Prime-Number\bin\Debug\Prime-Number.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Prime-Number\Prime-Number\bin\Debug\Prime-Number.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Prime-Number\Prime-Number\obj\Debug\Prime-Number.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Prime-Number\Prime-Number\obj\Debug\Prime-Number.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Prime-Number\Prime-Number\obj\Debug\Prime-Number.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Prime-Number\Prime-Number\obj\Debug\Prime-Number.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Prime-Number\Prime-Number\obj\Debug\Prime-Number.exe.config

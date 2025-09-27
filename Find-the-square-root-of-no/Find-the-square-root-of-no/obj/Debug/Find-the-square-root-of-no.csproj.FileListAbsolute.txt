@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-the-square-root-of-no\Find-the-square-root-of-no\bin\Debug\Find-the-square-root-of-no.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-the-square-root-of-no\Find-the-square-root-of-no\bin\Debug\Find-the-square-root-of-no.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-the-square-root-of-no\Find-the-square-root-of-no\bin\Debug\Find-the-square-root-of-no.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-the-square-root-of-no\Find-the-square-root-of-no\obj\Debug\Find-the-square-root-of-no.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-the-square-root-of-no\Find-the-square-root-of-no\obj\Debug\Find-the-square-root-of-no.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-the-square-root-of-no\Find-the-square-root-of-no\obj\Debug\Find-the-square-root-of-no.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-the-square-root-of-no\Find-the-square-root-of-no\obj\Debug\Find-the-square-root-of-no.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Find-the-square-root-of-no\Find-the-square-root-of-no\obj\Debug\Find-the-square-root-of-no.exe.config

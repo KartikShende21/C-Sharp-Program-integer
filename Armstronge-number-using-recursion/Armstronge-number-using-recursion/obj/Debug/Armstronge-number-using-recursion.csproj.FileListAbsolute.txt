@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Armstronge-number-using-recursion\Armstronge-number-using-recursion\bin\Debug\Armstronge-number-using-recursion.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Armstronge-number-using-recursion\Armstronge-number-using-recursion\bin\Debug\Armstronge-number-using-recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Armstronge-number-using-recursion\Armstronge-number-using-recursion\bin\Debug\Armstronge-number-using-recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Armstronge-number-using-recursion\Armstronge-number-using-recursion\obj\Debug\Armstronge-number-using-recursion.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Armstronge-number-using-recursion\Armstronge-number-using-recursion\obj\Debug\Armstronge-number-using-recursion.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Armstronge-number-using-recursion\Armstronge-number-using-recursion\obj\Debug\Armstronge-number-using-recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Armstronge-number-using-recursion\Armstronge-number-using-recursion\obj\Debug\Armstronge-number-using-recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Armstronge-number-using-recursion\Armstronge-number-using-recursion\obj\Debug\Armstronge-number-using-recursion.exe.config

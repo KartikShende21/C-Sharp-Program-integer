@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Squre-of-series-upto-N\Squre-of-series-upto-N\bin\Debug\Squre-of-series-upto-N.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Squre-of-series-upto-N\Squre-of-series-upto-N\bin\Debug\Squre-of-series-upto-N.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Squre-of-series-upto-N\Squre-of-series-upto-N\bin\Debug\Squre-of-series-upto-N.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Squre-of-series-upto-N\Squre-of-series-upto-N\obj\Debug\Squre-of-series-upto-N.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Squre-of-series-upto-N\Squre-of-series-upto-N\obj\Debug\Squre-of-series-upto-N.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Squre-of-series-upto-N\Squre-of-series-upto-N\obj\Debug\Squre-of-series-upto-N.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Squre-of-series-upto-N\Squre-of-series-upto-N\obj\Debug\Squre-of-series-upto-N.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Squre-of-series-upto-N\Squre-of-series-upto-N\obj\Debug\Squre-of-series-upto-N.exe.config

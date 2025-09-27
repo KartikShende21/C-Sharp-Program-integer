@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\Desktop\\Console-Program-String\\Check-odd-even-using-Nested-ifelse-loop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4ECF96DF-987C-479F-B3DF-63C6A185146F}|Check-odd-even-using-Nested-ifelse-loop\\Check-odd-even-using-Nested-ifelse-loop.csproj|c:\\users\\pooja\\desktop\\console-program-string\\check-odd-even-using-nested-ifelse-loop\\check-odd-even-using-nested-ifelse-loop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4ECF96DF-987C-479F-B3DF-63C6A185146F}|Check-odd-even-using-Nested-ifelse-loop\\Check-odd-even-using-Nested-ifelse-loop.csproj|solutionrelative:check-odd-even-using-nested-ifelse-loop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\Console-Program-String\\Check-odd-even-using-Nested-ifelse-loop\\Check-odd-even-using-Nested-ifelse-loop\\Program.cs",
+              "RelativeDocumentMoniker": "Check-odd-even-using-Nested-ifelse-loop\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\Console-Program-String\\Check-odd-even-using-Nested-ifelse-loop\\Check-odd-even-using-Nested-ifelse-loop\\Program.cs",
+              "RelativeToolTip": "Check-odd-even-using-Nested-ifelse-loop\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAYwCMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2116-06-27T11:37:59.772Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

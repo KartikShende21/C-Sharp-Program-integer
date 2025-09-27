@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-no-using-tuple-Deconstruction\Swaping-of-no-using-tuple-Deconstruction\bin\Debug\Swaping-of-no-using-tuple-Deconstruction.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-no-using-tuple-Deconstruction\Swaping-of-no-using-tuple-Deconstruction\bin\Debug\Swaping-of-no-using-tuple-Deconstruction.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-no-using-tuple-Deconstruction\Swaping-of-no-using-tuple-Deconstruction\bin\Debug\Swaping-of-no-using-tuple-Deconstruction.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-no-using-tuple-Deconstruction\Swaping-of-no-using-tuple-Deconstruction\obj\Debug\Swaping-of-no-using-tuple-Deconstruction.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-no-using-tuple-Deconstruction\Swaping-of-no-using-tuple-Deconstruction\obj\Debug\Swaping-of-no-using-tuple-Deconstruction.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-no-using-tuple-Deconstruction\Swaping-of-no-using-tuple-Deconstruction\obj\Debug\Swaping-of-no-using-tuple-Deconstruction.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-of-no-using-tuple-Deconstruction\Swaping-of-no-using-tuple-Deconstruction\obj\Debug\Swaping-of-no-using-tuple-Deconstruction.pdb

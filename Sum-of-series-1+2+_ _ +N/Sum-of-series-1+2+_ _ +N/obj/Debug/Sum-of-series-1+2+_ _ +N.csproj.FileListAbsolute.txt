@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-series-1+2+_ _ +N\Sum-of-series-1+2+_ _ +N\bin\Debug\Sum-of-series-1+2+_ _ +N.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-series-1+2+_ _ +N\Sum-of-series-1+2+_ _ +N\bin\Debug\Sum-of-series-1+2+_ _ +N.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-series-1+2+_ _ +N\Sum-of-series-1+2+_ _ +N\bin\Debug\Sum-of-series-1+2+_ _ +N.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-series-1+2+_ _ +N\Sum-of-series-1+2+_ _ +N\obj\Debug\Sum-of-series-1+2+_ _ +N.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-series-1+2+_ _ +N\Sum-of-series-1+2+_ _ +N\obj\Debug\Sum-of-series-1+2+_ _ +N.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-series-1+2+_ _ +N\Sum-of-series-1+2+_ _ +N\obj\Debug\Sum-of-series-1+2+_ _ +N.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-series-1+2+_ _ +N\Sum-of-series-1+2+_ _ +N\obj\Debug\Sum-of-series-1+2+_ _ +N.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-series-1+2+_ _ +N\Sum-of-series-1+2+_ _ +N\obj\Debug\Sum-of-series-1+2+_ _ +N.exe.config

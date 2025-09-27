@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Haapy-number-find\Haapy-number-find\bin\Debug\Haapy-number-find.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Haapy-number-find\Haapy-number-find\bin\Debug\Haapy-number-find.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Haapy-number-find\Haapy-number-find\bin\Debug\Haapy-number-find.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Haapy-number-find\Haapy-number-find\obj\Debug\Haapy-number-find.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Haapy-number-find\Haapy-number-find\obj\Debug\Haapy-number-find.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Haapy-number-find\Haapy-number-find\obj\Debug\Haapy-number-find.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Haapy-number-find\Haapy-number-find\obj\Debug\Haapy-number-find.pdb

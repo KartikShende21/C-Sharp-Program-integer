@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\sum-of-squares-upto-N-using-Recursion\sum-of-squares-upto-N-using-Recursion\bin\Debug\sum-of-squares-upto-N-using-Recursion.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\sum-of-squares-upto-N-using-Recursion\sum-of-squares-upto-N-using-Recursion\bin\Debug\sum-of-squares-upto-N-using-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\sum-of-squares-upto-N-using-Recursion\sum-of-squares-upto-N-using-Recursion\bin\Debug\sum-of-squares-upto-N-using-Recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\sum-of-squares-upto-N-using-Recursion\sum-of-squares-upto-N-using-Recursion\obj\Debug\sum-of-squares-upto-N-using-Recursion.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\sum-of-squares-upto-N-using-Recursion\sum-of-squares-upto-N-using-Recursion\obj\Debug\sum-of-squares-upto-N-using-Recursion.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\sum-of-squares-upto-N-using-Recursion\sum-of-squares-upto-N-using-Recursion\obj\Debug\sum-of-squares-upto-N-using-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\sum-of-squares-upto-N-using-Recursion\sum-of-squares-upto-N-using-Recursion\obj\Debug\sum-of-squares-upto-N-using-Recursion.pdb

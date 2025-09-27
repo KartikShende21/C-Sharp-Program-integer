@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Remove-Dup-integer-from-2-Array-LINQ-Method\Remove-Dup-integer-from-2-Array-LINQ-Method\bin\Debug\Remove-Dup-integer-from-2-Array-LINQ-Method.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Remove-Dup-integer-from-2-Array-LINQ-Method\Remove-Dup-integer-from-2-Array-LINQ-Method\bin\Debug\Remove-Dup-integer-from-2-Array-LINQ-Method.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Remove-Dup-integer-from-2-Array-LINQ-Method\Remove-Dup-integer-from-2-Array-LINQ-Method\bin\Debug\Remove-Dup-integer-from-2-Array-LINQ-Method.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Remove-Dup-integer-from-2-Array-LINQ-Method\Remove-Dup-integer-from-2-Array-LINQ-Method\obj\Debug\Remove-Dup-integer-from-2-Array-LINQ-Method.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Remove-Dup-integer-from-2-Array-LINQ-Method\Remove-Dup-integer-from-2-Array-LINQ-Method\obj\Debug\Remove-Dup-integer-from-2-Array-LINQ-Method.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Remove-Dup-integer-from-2-Array-LINQ-Method\Remove-Dup-integer-from-2-Array-LINQ-Method\obj\Debug\Remove-Dup-integer-from-2-Array-LINQ-Method.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Remove-Dup-integer-from-2-Array-LINQ-Method\Remove-Dup-integer-from-2-Array-LINQ-Method\obj\Debug\Remove-Dup-integer-from-2-Array-LINQ-Method.pdb

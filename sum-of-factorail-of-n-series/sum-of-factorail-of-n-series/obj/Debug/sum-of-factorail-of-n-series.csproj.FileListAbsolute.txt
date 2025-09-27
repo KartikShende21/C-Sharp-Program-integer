@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\sum-of-factorail-of-n-series\sum-of-factorail-of-n-series\bin\Debug\sum-of-factorail-of-n-series.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\sum-of-factorail-of-n-series\sum-of-factorail-of-n-series\bin\Debug\sum-of-factorail-of-n-series.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\sum-of-factorail-of-n-series\sum-of-factorail-of-n-series\bin\Debug\sum-of-factorail-of-n-series.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\sum-of-factorail-of-n-series\sum-of-factorail-of-n-series\obj\Debug\sum-of-factorail-of-n-series.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\sum-of-factorail-of-n-series\sum-of-factorail-of-n-series\obj\Debug\sum-of-factorail-of-n-series.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\sum-of-factorail-of-n-series\sum-of-factorail-of-n-series\obj\Debug\sum-of-factorail-of-n-series.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\sum-of-factorail-of-n-series\sum-of-factorail-of-n-series\obj\Debug\sum-of-factorail-of-n-series.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\sum-of-factorail-of-n-series\sum-of-factorail-of-n-series\obj\Debug\sum-of-factorail-of-n-series.exe.config

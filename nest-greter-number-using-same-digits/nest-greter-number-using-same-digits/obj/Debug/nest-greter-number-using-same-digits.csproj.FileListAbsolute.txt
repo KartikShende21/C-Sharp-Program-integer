@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\nest-greter-number-using-same-digits\nest-greter-number-using-same-digits\bin\Debug\nest-greter-number-using-same-digits.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\nest-greter-number-using-same-digits\nest-greter-number-using-same-digits\bin\Debug\nest-greter-number-using-same-digits.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\nest-greter-number-using-same-digits\nest-greter-number-using-same-digits\bin\Debug\nest-greter-number-using-same-digits.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\nest-greter-number-using-same-digits\nest-greter-number-using-same-digits\obj\Debug\nest-greter-number-using-same-digits.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\nest-greter-number-using-same-digits\nest-greter-number-using-same-digits\obj\Debug\nest-greter-number-using-same-digits.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\nest-greter-number-using-same-digits\nest-greter-number-using-same-digits\obj\Debug\nest-greter-number-using-same-digits.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\nest-greter-number-using-same-digits\nest-greter-number-using-same-digits\obj\Debug\nest-greter-number-using-same-digits.pdb

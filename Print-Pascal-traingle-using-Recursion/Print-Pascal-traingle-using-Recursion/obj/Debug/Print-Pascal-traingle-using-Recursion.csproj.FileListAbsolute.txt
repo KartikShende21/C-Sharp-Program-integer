@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Print-Pascal-traingle-using-Recursion\Print-Pascal-traingle-using-Recursion\bin\Debug\Print-Pascal-traingle-using-Recursion.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Print-Pascal-traingle-using-Recursion\Print-Pascal-traingle-using-Recursion\bin\Debug\Print-Pascal-traingle-using-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Print-Pascal-traingle-using-Recursion\Print-Pascal-traingle-using-Recursion\bin\Debug\Print-Pascal-traingle-using-Recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Print-Pascal-traingle-using-Recursion\Print-Pascal-traingle-using-Recursion\obj\Debug\Print-Pascal-traingle-using-Recursion.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Print-Pascal-traingle-using-Recursion\Print-Pascal-traingle-using-Recursion\obj\Debug\Print-Pascal-traingle-using-Recursion.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Print-Pascal-traingle-using-Recursion\Print-Pascal-traingle-using-Recursion\obj\Debug\Print-Pascal-traingle-using-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Print-Pascal-traingle-using-Recursion\Print-Pascal-traingle-using-Recursion\obj\Debug\Print-Pascal-traingle-using-Recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Print-Pascal-traingle-using-Recursion\Print-Pascal-traingle-using-Recursion\obj\Debug\Print-Pascal-traingle-using-Recursion.exe.config

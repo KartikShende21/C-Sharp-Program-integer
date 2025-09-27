@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "nest-greter-number-using-same-digits", "nest-greter-number-using-same-digits\nest-greter-number-using-same-digits.csproj", "{F28E90DC-DF88-4D79-AF40-C2EDB467CEED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F28E90DC-DF88-4D79-AF40-C2EDB467CEED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F28E90DC-DF88-4D79-AF40-C2EDB467CEED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F28E90DC-DF88-4D79-AF40-C2EDB467CEED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F28E90DC-DF88-4D79-AF40-C2EDB467CEED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {864C0B44-8872-49F1-98EE-A00ABF4184A3}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-2-no-use-recursion-without-third-var\Swaping-2-no-use-recursion-without-third-var\bin\Debug\Swaping-2-no-use-recursion-without-third-var.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-2-no-use-recursion-without-third-var\Swaping-2-no-use-recursion-without-third-var\bin\Debug\Swaping-2-no-use-recursion-without-third-var.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-2-no-use-recursion-without-third-var\Swaping-2-no-use-recursion-without-third-var\bin\Debug\Swaping-2-no-use-recursion-without-third-var.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-2-no-use-recursion-without-third-var\Swaping-2-no-use-recursion-without-third-var\obj\Debug\Swaping-2-no-use-recursion-without-third-var.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-2-no-use-recursion-without-third-var\Swaping-2-no-use-recursion-without-third-var\obj\Debug\Swaping-2-no-use-recursion-without-third-var.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-2-no-use-recursion-without-third-var\Swaping-2-no-use-recursion-without-third-var\obj\Debug\Swaping-2-no-use-recursion-without-third-var.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-2-no-use-recursion-without-third-var\Swaping-2-no-use-recursion-without-third-var\obj\Debug\Swaping-2-no-use-recursion-without-third-var.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-2-no-use-recursion-without-third-var\Swaping-2-no-use-recursion-without-third-var\obj\Debug\Swaping-2-no-use-recursion-without-third-var.exe.config

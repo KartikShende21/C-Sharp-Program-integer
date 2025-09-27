@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-factorial-series-1!-2!-n!-using-recursion\Sum-of-factorial-series-1!-2!-n!-using-recursion\bin\Debug\Sum-of-factorial-series-1!-2!-n!-using-recursion.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-factorial-series-1!-2!-n!-using-recursion\Sum-of-factorial-series-1!-2!-n!-using-recursion\bin\Debug\Sum-of-factorial-series-1!-2!-n!-using-recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-factorial-series-1!-2!-n!-using-recursion\Sum-of-factorial-series-1!-2!-n!-using-recursion\bin\Debug\Sum-of-factorial-series-1!-2!-n!-using-recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-factorial-series-1!-2!-n!-using-recursion\Sum-of-factorial-series-1!-2!-n!-using-recursion\obj\Debug\Sum-of-factorial-series-1!-2!-n!-using-recursion.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-factorial-series-1!-2!-n!-using-recursion\Sum-of-factorial-series-1!-2!-n!-using-recursion\obj\Debug\Sum-of-factorial-series-1!-2!-n!-using-recursion.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-factorial-series-1!-2!-n!-using-recursion\Sum-of-factorial-series-1!-2!-n!-using-recursion\obj\Debug\Sum-of-factorial-series-1!-2!-n!-using-recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-factorial-series-1!-2!-n!-using-recursion\Sum-of-factorial-series-1!-2!-n!-using-recursion\obj\Debug\Sum-of-factorial-series-1!-2!-n!-using-recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Sum-of-factorial-series-1!-2!-n!-using-recursion\Sum-of-factorial-series-1!-2!-n!-using-recursion\obj\Debug\Sum-of-factorial-series-1!-2!-n!-using-recursion.exe.config

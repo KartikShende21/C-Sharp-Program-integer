@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\Desktop\\Console-Program Integer\\Swaping-of-no-using-tuple-Deconstruction\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9603BF89-3FF2-4F0B-A382-96EC48D9E370}|Swaping-of-no-using-tuple-Deconstruction\\Swaping-of-no-using-tuple-Deconstruction.csproj|c:\\users\\pooja\\desktop\\console-program integer\\swaping-of-no-using-tuple-deconstruction\\swaping-of-no-using-tuple-deconstruction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9603BF89-3FF2-4F0B-A382-96EC48D9E370}|Swaping-of-no-using-tuple-Deconstruction\\Swaping-of-no-using-tuple-Deconstruction.csproj|solutionrelative:swaping-of-no-using-tuple-deconstruction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\Console-Program Integer\\Swaping-of-no-using-tuple-Deconstruction\\Swaping-of-no-using-tuple-Deconstruction\\Program.cs",
+              "RelativeDocumentMoniker": "Swaping-of-no-using-tuple-Deconstruction\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\Console-Program Integer\\Swaping-of-no-using-tuple-Deconstruction\\Swaping-of-no-using-tuple-Deconstruction\\Program.cs",
+              "RelativeToolTip": "Swaping-of-no-using-tuple-Deconstruction\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2116-06-27T08:09:30.86Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

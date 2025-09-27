@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Frequency-of-digits\Frequency-of-digits\bin\Debug\Frequency-of-digits.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Frequency-of-digits\Frequency-of-digits\bin\Debug\Frequency-of-digits.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Frequency-of-digits\Frequency-of-digits\bin\Debug\Frequency-of-digits.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Frequency-of-digits\Frequency-of-digits\obj\Debug\Frequency-of-digits.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Frequency-of-digits\Frequency-of-digits\obj\Debug\Frequency-of-digits.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Frequency-of-digits\Frequency-of-digits\obj\Debug\Frequency-of-digits.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Frequency-of-digits\Frequency-of-digits\obj\Debug\Frequency-of-digits.pdb

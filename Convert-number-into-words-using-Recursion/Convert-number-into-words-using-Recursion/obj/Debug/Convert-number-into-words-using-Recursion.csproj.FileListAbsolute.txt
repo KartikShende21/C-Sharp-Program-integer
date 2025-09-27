@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Convert-number-into-words-using-Recursion\Convert-number-into-words-using-Recursion\bin\Debug\Convert-number-into-words-using-Recursion.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Convert-number-into-words-using-Recursion\Convert-number-into-words-using-Recursion\bin\Debug\Convert-number-into-words-using-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Convert-number-into-words-using-Recursion\Convert-number-into-words-using-Recursion\bin\Debug\Convert-number-into-words-using-Recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Convert-number-into-words-using-Recursion\Convert-number-into-words-using-Recursion\obj\Debug\Convert-number-into-words-using-Recursion.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Convert-number-into-words-using-Recursion\Convert-number-into-words-using-Recursion\obj\Debug\Convert-number-into-words-using-Recursion.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Convert-number-into-words-using-Recursion\Convert-number-into-words-using-Recursion\obj\Debug\Convert-number-into-words-using-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Convert-number-into-words-using-Recursion\Convert-number-into-words-using-Recursion\obj\Debug\Convert-number-into-words-using-Recursion.pdb

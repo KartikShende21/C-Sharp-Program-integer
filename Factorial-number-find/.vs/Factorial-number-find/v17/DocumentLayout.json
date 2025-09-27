@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\Desktop\\Console-Program Integer\\Factorial-number-find\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EF3436FF-9035-4395-89F1-348DCB8C8105}|Factorial-number-find\\Factorial-number-find.csproj|c:\\users\\pooja\\desktop\\console-program integer\\factorial-number-find\\factorial-number-find\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF3436FF-9035-4395-89F1-348DCB8C8105}|Factorial-number-find\\Factorial-number-find.csproj|solutionrelative:factorial-number-find\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\Console-Program Integer\\Factorial-number-find\\Factorial-number-find\\Program.cs",
+              "RelativeDocumentMoniker": "Factorial-number-find\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\Console-Program Integer\\Factorial-number-find\\Factorial-number-find\\Program.cs",
+              "RelativeToolTip": "Factorial-number-find\\Program.cs",
+              "ViewState": "AgIAAAgAAAAwMzMzMzM7wBQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T10:41:57.152Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

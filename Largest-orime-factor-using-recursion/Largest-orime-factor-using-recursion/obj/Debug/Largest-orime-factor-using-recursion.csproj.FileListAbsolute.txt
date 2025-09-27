@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Largest-orime-factor-using-recursion\Largest-orime-factor-using-recursion\bin\Debug\Largest-orime-factor-using-recursion.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Largest-orime-factor-using-recursion\Largest-orime-factor-using-recursion\bin\Debug\Largest-orime-factor-using-recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Largest-orime-factor-using-recursion\Largest-orime-factor-using-recursion\bin\Debug\Largest-orime-factor-using-recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Largest-orime-factor-using-recursion\Largest-orime-factor-using-recursion\obj\Debug\Largest-orime-factor-using-recursion.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Largest-orime-factor-using-recursion\Largest-orime-factor-using-recursion\obj\Debug\Largest-orime-factor-using-recursion.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Largest-orime-factor-using-recursion\Largest-orime-factor-using-recursion\obj\Debug\Largest-orime-factor-using-recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Largest-orime-factor-using-recursion\Largest-orime-factor-using-recursion\obj\Debug\Largest-orime-factor-using-recursion.pdb

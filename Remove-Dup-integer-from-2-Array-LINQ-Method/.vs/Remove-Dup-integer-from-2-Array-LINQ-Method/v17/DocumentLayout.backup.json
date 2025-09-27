@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\Desktop\\Console-Program Integer\\Remove-Dup-integer-from-2-Array-LINQ-Method\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FF86E98B-ABB3-4B63-B184-87C295050608}|Remove-Dup-integer-from-2-Array-LINQ-Method\\Remove-Dup-integer-from-2-Array-LINQ-Method.csproj|c:\\users\\pooja\\desktop\\console-program integer\\remove-dup-integer-from-2-array-linq-method\\remove-dup-integer-from-2-array-linq-method\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF86E98B-ABB3-4B63-B184-87C295050608}|Remove-Dup-integer-from-2-Array-LINQ-Method\\Remove-Dup-integer-from-2-Array-LINQ-Method.csproj|solutionrelative:remove-dup-integer-from-2-array-linq-method\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\Console-Program Integer\\Remove-Dup-integer-from-2-Array-LINQ-Method\\Remove-Dup-integer-from-2-Array-LINQ-Method\\Program.cs",
+              "RelativeDocumentMoniker": "Remove-Dup-integer-from-2-Array-LINQ-Method\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\Console-Program Integer\\Remove-Dup-integer-from-2-Array-LINQ-Method\\Remove-Dup-integer-from-2-Array-LINQ-Method\\Program.cs",
+              "RelativeToolTip": "Remove-Dup-integer-from-2-Array-LINQ-Method\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwBAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2116-06-27T10:43:48.371Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

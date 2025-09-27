@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Largest-Prime-Factor\Largest-Prime-Factor\bin\Debug\Largest-Prime-Factor.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Largest-Prime-Factor\Largest-Prime-Factor\bin\Debug\Largest-Prime-Factor.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Largest-Prime-Factor\Largest-Prime-Factor\bin\Debug\Largest-Prime-Factor.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Largest-Prime-Factor\Largest-Prime-Factor\obj\Debug\Largest-Prime-Factor.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Largest-Prime-Factor\Largest-Prime-Factor\obj\Debug\Largest-Prime-Factor.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Largest-Prime-Factor\Largest-Prime-Factor\obj\Debug\Largest-Prime-Factor.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Largest-Prime-Factor\Largest-Prime-Factor\obj\Debug\Largest-Prime-Factor.pdb

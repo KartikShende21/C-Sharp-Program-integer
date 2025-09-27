@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\GCD-of-two-number\GCD-of-two-number\bin\Debug\GCD-of-two-number.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\GCD-of-two-number\GCD-of-two-number\bin\Debug\GCD-of-two-number.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\GCD-of-two-number\GCD-of-two-number\bin\Debug\GCD-of-two-number.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\GCD-of-two-number\GCD-of-two-number\obj\Debug\GCD-of-two-number.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\GCD-of-two-number\GCD-of-two-number\obj\Debug\GCD-of-two-number.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\GCD-of-two-number\GCD-of-two-number\obj\Debug\GCD-of-two-number.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\GCD-of-two-number\GCD-of-two-number\obj\Debug\GCD-of-two-number.pdb

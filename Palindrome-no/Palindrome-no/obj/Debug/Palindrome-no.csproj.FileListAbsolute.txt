@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Palindrome-no\Palindrome-no\bin\Debug\Palindrome-no.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Palindrome-no\Palindrome-no\bin\Debug\Palindrome-no.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Palindrome-no\Palindrome-no\bin\Debug\Palindrome-no.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Palindrome-no\Palindrome-no\obj\Debug\Palindrome-no.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Palindrome-no\Palindrome-no\obj\Debug\Palindrome-no.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Palindrome-no\Palindrome-no\obj\Debug\Palindrome-no.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Palindrome-no\Palindrome-no\obj\Debug\Palindrome-no.pdb

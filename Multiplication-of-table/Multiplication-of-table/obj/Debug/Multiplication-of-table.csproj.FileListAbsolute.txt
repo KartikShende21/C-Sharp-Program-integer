@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Multiplication-of-table\Multiplication-of-table\bin\Debug\Multiplication-of-table.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Multiplication-of-table\Multiplication-of-table\bin\Debug\Multiplication-of-table.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Multiplication-of-table\Multiplication-of-table\bin\Debug\Multiplication-of-table.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Multiplication-of-table\Multiplication-of-table\obj\Debug\Multiplication-of-table.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Multiplication-of-table\Multiplication-of-table\obj\Debug\Multiplication-of-table.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Multiplication-of-table\Multiplication-of-table\obj\Debug\Multiplication-of-table.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Multiplication-of-table\Multiplication-of-table\obj\Debug\Multiplication-of-table.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Multiplication-of-table\Multiplication-of-table\obj\Debug\Multiplication-of-table.exe.config

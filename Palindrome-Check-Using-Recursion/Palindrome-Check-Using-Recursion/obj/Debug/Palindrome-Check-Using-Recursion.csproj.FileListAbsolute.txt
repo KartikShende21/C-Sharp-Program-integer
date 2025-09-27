@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Palindrome-Check-Using-Recursion\Palindrome-Check-Using-Recursion\bin\Debug\Palindrome-Check-Using-Recursion.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Palindrome-Check-Using-Recursion\Palindrome-Check-Using-Recursion\bin\Debug\Palindrome-Check-Using-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Palindrome-Check-Using-Recursion\Palindrome-Check-Using-Recursion\bin\Debug\Palindrome-Check-Using-Recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Palindrome-Check-Using-Recursion\Palindrome-Check-Using-Recursion\obj\Debug\Palindrome-Check-Using-Recursion.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Palindrome-Check-Using-Recursion\Palindrome-Check-Using-Recursion\obj\Debug\Palindrome-Check-Using-Recursion.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Palindrome-Check-Using-Recursion\Palindrome-Check-Using-Recursion\obj\Debug\Palindrome-Check-Using-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Palindrome-Check-Using-Recursion\Palindrome-Check-Using-Recursion\obj\Debug\Palindrome-Check-Using-Recursion.pdb

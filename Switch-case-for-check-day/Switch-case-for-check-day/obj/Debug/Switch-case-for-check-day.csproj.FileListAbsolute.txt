@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program-String\Switch-case-for-check-day\Switch-case-for-check-day\bin\Debug\Switch-case-for-check-day.exe.config
+C:\Users\Pooja\Desktop\Console-Program-String\Switch-case-for-check-day\Switch-case-for-check-day\bin\Debug\Switch-case-for-check-day.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Switch-case-for-check-day\Switch-case-for-check-day\bin\Debug\Switch-case-for-check-day.pdb
+C:\Users\Pooja\Desktop\Console-Program-String\Switch-case-for-check-day\Switch-case-for-check-day\obj\Debug\Switch-case-for-check-day.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Switch-case-for-check-day\Switch-case-for-check-day\obj\Debug\Switch-case-for-check-day.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program-String\Switch-case-for-check-day\Switch-case-for-check-day\obj\Debug\Switch-case-for-check-day.exe
+C:\Users\Pooja\Desktop\Console-Program-String\Switch-case-for-check-day\Switch-case-for-check-day\obj\Debug\Switch-case-for-check-day.pdb

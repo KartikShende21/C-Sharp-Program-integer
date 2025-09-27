@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pooja\\Desktop\\Console-Program Integer\\Swaping-of-two-no-using-three-variable\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5CA2A058-54B9-41EB-B8FF-D0FBA5C2D459}|Swaping-of-two-no-using-three-variable\\Swaping-of-two-no-using-three-variable.csproj|c:\\users\\pooja\\desktop\\console-program integer\\swaping-of-two-no-using-three-variable\\swaping-of-two-no-using-three-variable\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CA2A058-54B9-41EB-B8FF-D0FBA5C2D459}|Swaping-of-two-no-using-three-variable\\Swaping-of-two-no-using-three-variable.csproj|solutionrelative:swaping-of-two-no-using-three-variable\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pooja\\Desktop\\Console-Program Integer\\Swaping-of-two-no-using-three-variable\\Swaping-of-two-no-using-three-variable\\Program.cs",
+              "RelativeDocumentMoniker": "Swaping-of-two-no-using-three-variable\\Program.cs",
+              "ToolTip": "C:\\Users\\Pooja\\Desktop\\Console-Program Integer\\Swaping-of-two-no-using-three-variable\\Swaping-of-two-no-using-three-variable\\Program.cs",
+              "RelativeToolTip": "Swaping-of-two-no-using-three-variable\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwBYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-24T11:03:46.355Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

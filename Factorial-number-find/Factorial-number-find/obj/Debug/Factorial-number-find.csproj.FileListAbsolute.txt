@@ -1,0 +1,8 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Factorial-number-find\Factorial-number-find\bin\Debug\Factorial-number-find.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Factorial-number-find\Factorial-number-find\bin\Debug\Factorial-number-find.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Factorial-number-find\Factorial-number-find\bin\Debug\Factorial-number-find.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Factorial-number-find\Factorial-number-find\obj\Debug\Factorial-number-find.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Factorial-number-find\Factorial-number-find\obj\Debug\Factorial-number-find.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Factorial-number-find\Factorial-number-find\obj\Debug\Factorial-number-find.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Factorial-number-find\Factorial-number-find\obj\Debug\Factorial-number-find.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Factorial-number-find\Factorial-number-find\obj\Debug\Factorial-number-find.exe.config

@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-2-no-using-ref-key-&-Recursion\Swaping-2-no-using-ref-key-&-Recursion\bin\Debug\Swaping-2-no-using-ref-key-&-Recursion.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-2-no-using-ref-key-&-Recursion\Swaping-2-no-using-ref-key-&-Recursion\bin\Debug\Swaping-2-no-using-ref-key-&-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-2-no-using-ref-key-&-Recursion\Swaping-2-no-using-ref-key-&-Recursion\bin\Debug\Swaping-2-no-using-ref-key-&-Recursion.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-2-no-using-ref-key-&-Recursion\Swaping-2-no-using-ref-key-&-Recursion\obj\Debug\Swaping-2-no-using-ref-key-&-Recursion.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-2-no-using-ref-key-&-Recursion\Swaping-2-no-using-ref-key-&-Recursion\obj\Debug\Swaping-2-no-using-ref-key-&-Recursion.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-2-no-using-ref-key-&-Recursion\Swaping-2-no-using-ref-key-&-Recursion\obj\Debug\Swaping-2-no-using-ref-key-&-Recursion.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Swaping-2-no-using-ref-key-&-Recursion\Swaping-2-no-using-ref-key-&-Recursion\obj\Debug\Swaping-2-no-using-ref-key-&-Recursion.pdb

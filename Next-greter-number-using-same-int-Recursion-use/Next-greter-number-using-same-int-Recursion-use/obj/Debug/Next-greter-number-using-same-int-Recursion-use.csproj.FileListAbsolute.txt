@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Next-greter-number-using-same-int-Recursion-use\Next-greter-number-using-same-int-Recursion-use\bin\Debug\Next-greter-number-using-same-int-Recursion-use.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Next-greter-number-using-same-int-Recursion-use\Next-greter-number-using-same-int-Recursion-use\bin\Debug\Next-greter-number-using-same-int-Recursion-use.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Next-greter-number-using-same-int-Recursion-use\Next-greter-number-using-same-int-Recursion-use\bin\Debug\Next-greter-number-using-same-int-Recursion-use.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Next-greter-number-using-same-int-Recursion-use\Next-greter-number-using-same-int-Recursion-use\obj\Debug\Next-greter-number-using-same-int-Recursion-use.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Next-greter-number-using-same-int-Recursion-use\Next-greter-number-using-same-int-Recursion-use\obj\Debug\Next-greter-number-using-same-int-Recursion-use.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Next-greter-number-using-same-int-Recursion-use\Next-greter-number-using-same-int-Recursion-use\obj\Debug\Next-greter-number-using-same-int-Recursion-use.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Next-greter-number-using-same-int-Recursion-use\Next-greter-number-using-same-int-Recursion-use\obj\Debug\Next-greter-number-using-same-int-Recursion-use.pdb

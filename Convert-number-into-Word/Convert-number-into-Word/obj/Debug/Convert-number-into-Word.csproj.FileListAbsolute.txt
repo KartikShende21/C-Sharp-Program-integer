@@ -1,0 +1,7 @@
+C:\Users\Pooja\Desktop\Console-Program Integer\Convert-number-into-Word\Convert-number-into-Word\bin\Debug\Convert-number-into-Word.exe.config
+C:\Users\Pooja\Desktop\Console-Program Integer\Convert-number-into-Word\Convert-number-into-Word\bin\Debug\Convert-number-into-Word.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Convert-number-into-Word\Convert-number-into-Word\bin\Debug\Convert-number-into-Word.pdb
+C:\Users\Pooja\Desktop\Console-Program Integer\Convert-number-into-Word\Convert-number-into-Word\obj\Debug\Convert-number-into-Word.csproj.AssemblyReference.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Convert-number-into-Word\Convert-number-into-Word\obj\Debug\Convert-number-into-Word.csproj.CoreCompileInputs.cache
+C:\Users\Pooja\Desktop\Console-Program Integer\Convert-number-into-Word\Convert-number-into-Word\obj\Debug\Convert-number-into-Word.exe
+C:\Users\Pooja\Desktop\Console-Program Integer\Convert-number-into-Word\Convert-number-into-Word\obj\Debug\Convert-number-into-Word.pdb
